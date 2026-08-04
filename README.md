@@ -203,7 +203,7 @@ The platform provides dedicated authentication flows for customers, companies, a
 
 Customers can browse available products, search the catalog, and filter products by category.
 
-![Customer Shop](docs/image/customerpage.png)
+![Customer Shop](docs/image/customrpage.png)
 
 ### Shopping Cart
 
@@ -612,7 +612,11 @@ The internship provided practical experience in designing and developing a compl
 - Git and GitHub project documentation
 
 ---
+# 🙏 Acknowledgment
 
+Special thanks to **Dr. Mohammad Alwan** for his guidance, technical support, and valuable feedback throughout my internship at **SIGMA SMART TECH** and the development of this project.
+
+---
 # 👩‍💻 Author
 
 ## Fatimah Hammoud
