@@ -1,0 +1,56 @@
+/* company/ rd-company-variable */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800&display=swap');
+
+:root {
+  /* ── Brand ── */
+  --co-accent:          #f97316;
+  --co-accent-hover:    #ea6c0a;
+  --co-accent-light:    rgba(249, 115, 22, 0.08);
+  --co-accent-border:   rgba(249, 115, 22, 0.35);
+
+  /* ── Backgrounds ── */
+  --co-bg:              #f8f9fa;
+  --co-surface:         #ffffff;
+  --co-card:            #ffffff;
+  --co-card-hover:      #f1f3f5;
+  --co-input:           #f1f3f5;
+
+  /* ── Borders ── */
+  --co-border:          rgba(0, 0, 0, 0.08);
+  --co-border-md:       rgba(0, 0, 0, 0.13);
+  --co-border-focus:    rgba(249, 115, 22, 0.45);
+
+  /* ── Text ── */
+  --co-text-1:          #0f172a;
+  --co-text-2:          #475569;
+  --co-text-3:          #94a3b8;
+
+  /* ── Status ── */
+  --co-pending-bg:      rgba(245, 158, 11, 0.10);
+  --co-pending-border:  rgba(245, 158, 11, 0.30);
+  --co-pending-text:    #92400e;
+
+  --co-approved-bg:     rgba(34, 197, 94, 0.10);
+  --co-approved-border: rgba(34, 197, 94, 0.30);
+  --co-approved-text:   #14532d;
+
+  --co-rejected-bg:     rgba(239, 68, 68, 0.10);
+  --co-rejected-border: rgba(239, 68, 68, 0.30);
+  --co-rejected-text:   #7f1d1d;
+
+  /* ── Typography ── */
+  --co-font:            'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ── Radius ── */
+  --co-radius-sm:       6px;
+  --co-radius-md:       10px;
+  --co-radius-lg:       14px;
+  --co-radius-xl:       20px;
+
+  /* ── Sidebar ── */
+  --co-sidebar-w:       248px;
+  --co-topbar-h:        64px;
+
+  /* ── Transitions ── */
+  --co-transition:      all 0.2s ease;
+}

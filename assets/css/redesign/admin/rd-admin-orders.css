@@ -1,0 +1,112 @@
+/*rd-admin-orders.css*/
+
+/*  Order ID  */
+.ord-id {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--admin-text-1);
+}
+
+/*  Customer name */
+.ord-customer {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--admin-text-1);
+}
+
+/*  Address cell  */
+.ord-address {
+  font-size: 12.5px;
+  color: var(--admin-text-3);
+  max-width: 180px;
+  line-height: 1.4;
+}
+
+/*  Products cell (truncated) */
+.ord-products {
+  font-size: 12.5px;
+  color: var(--admin-text-2);
+  max-width: 230px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+  cursor: help;
+}
+
+/* Total price  */
+.ord-total {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--admin-accent);
+  font-family: 'DM Mono', monospace;
+}
+
+/*  Delivery fee  */
+.ord-fee {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--admin-text-2);
+  font-family: 'DM Mono', monospace;
+}
+
+/*  Date  */
+.ord-date {
+  font-size: 12.5px;
+  color: var(--admin-text-3);
+  white-space: nowrap;
+}
+
+/*  Phone  */
+.ord-phone {
+  font-size: 12.5px;
+  color: var(--admin-text-2);
+  white-space: nowrap;
+}
+
+/*  Email  */
+.ord-email {
+  font-size: 12px;
+  color: var(--admin-text-3);
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+}
+
+/* Summary bar on top  */
+.ord-summary-bar {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.ord-summary-chip {
+  background: var(--admin-card);
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius);
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ord-summary-chip .chip-num {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--admin-accent);
+  font-family: 'DM Mono', monospace;
+  line-height: 1;
+}
+
+.ord-summary-chip .chip-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--admin-text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  font-family: var(--admin-font);
+}

@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+
+# Logs
+*.log
+php_error.log
+logs/
+
+# Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Dependencies if added later
+/vendor/
+node_modules/
+
+# Archives
+*.zip
+*.rar
+*.7z

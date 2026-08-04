@@ -1,0 +1,199 @@
+.media-scroll {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  max-width: 150px;
+  padding: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0,0,0,0.10) transparent;
+}
+
+.media-scroll::-webkit-scrollbar { height: 3px; }
+.media-scroll::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.12); border-radius: 99px; }
+
+.media-item {
+  width: 52px;
+  height: 52px;
+  border-radius: 8px;
+  object-fit: cover;
+  cursor: pointer;
+  flex-shrink: 0;
+  border: 1px solid var(--admin-border);
+  transition: var(--admin-transition);
+}
+
+.media-item:hover {
+  border-color: var(--admin-accent-border);
+  transform: scale(1.06);
+}
+
+.ap-action-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ap-approve-btn {
+  padding: 6px 12px;
+  background: rgba(34,197,94,0.10);
+  border: 1px solid rgba(34,197,94,0.25);
+  color: #15803d;
+  border-radius: var(--admin-radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--admin-font);
+  transition: var(--admin-transition);
+  white-space: nowrap;
+}
+
+.ap-approve-btn:hover {
+  background: rgba(34,197,94,0.18);
+  border-color: rgba(34,197,94,0.40);
+}
+
+.ap-reject-btn {
+  padding: 6px 12px;
+  background: rgba(239,68,68,0.08);
+  border: 1px solid rgba(239,68,68,0.22);
+  color: #dc2626;
+  border-radius: var(--admin-radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--admin-font);
+  transition: var(--admin-transition);
+  white-space: nowrap;
+}
+
+.ap-reject-btn:hover {
+  background: rgba(239,68,68,0.15);
+  border-color: rgba(239,68,68,0.40);
+}
+
+.ap-delete-btn {
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.10);
+  color: var(--admin-text-3);
+  border-radius: var(--admin-radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--admin-font);
+  transition: var(--admin-transition);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ap-delete-btn:hover {
+  color: #dc2626;
+  border-color: rgba(239,68,68,0.30);
+}
+
+.ap-note-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  min-width: 220px;
+}
+
+.ap-note-input {
+  flex: 1;
+  padding: 7px 11px;
+  background: var(--admin-surface);
+  border: 1px solid var(--admin-border);
+  border-radius: var(--admin-radius-sm);
+  color: var(--admin-text-1);
+  font-size: 12.5px;
+  font-family: var(--admin-font);
+  outline: none;
+  transition: var(--admin-transition);
+  min-width: 0;
+}
+
+.ap-note-input:focus {
+  border-color: var(--admin-accent);
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.08);
+}
+
+.ap-note-input::placeholder { color: var(--admin-text-3); }
+
+.ap-send-btn {
+  padding: 7px 14px;
+  background: var(--admin-accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--admin-radius-sm);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--admin-font);
+  transition: var(--admin-transition);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ap-send-btn:hover { background: var(--admin-accent-hover); }
+
+.ap-prod-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--admin-text-1);
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: block;
+}
+
+.ap-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(8px);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  cursor: pointer;
+}
+
+.ap-modal.open { display: flex; }
+
+.ap-modal img,
+.ap-modal video {
+  max-width: 88%;
+  max-height: 88%;
+  border-radius: 12px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.6);
+}
+
+.ap-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  color: rgba(255,255,255,0.6);
+  font-size: 24px;
+  cursor: pointer;
+  line-height: 1;
+  transition: color 0.15s;
+}
+
+.ap-modal-close:hover { color: #fff; }
+
+.ap-no-media {
+  font-size: 11.5px;
+  color: var(--admin-text-3);
+  white-space: nowrap;
+}
+
+.ap-price {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--admin-accent);
+  font-family: 'DM Mono', monospace;
+}
